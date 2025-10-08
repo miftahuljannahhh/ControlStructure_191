@@ -10,3 +10,6 @@ elif percentage >= 60:
     print("Avarage performance")
 else:
     print("Needs Improvement")
+
+
+
